@@ -14,6 +14,7 @@ import {
   BrainCircuit,
   Sparkles,
   Workflow,
+  Bot
 } from "lucide-react";
 import { useEffect, useState } from "react";
 import { Download, X, User, Rocket } from "lucide-react";
@@ -59,6 +60,13 @@ export default function Dashboard() {
       link: "https://drive.google.com/file/d/19AJqeDX1yP2DuKmxH0SV_7APHbAOG29f/view?usp=sharing",
       tech: "Professional Profile",
       isNew: false,
+    },
+    {
+      title: "HR Agentic AI Assistant – Agentic AI, MCP & AI Governance",
+      icon: Bot,
+      link: "https://drive.google.com/file/d/1awMab9WhNx2s_GhSvXBJfxuG4K863HzV/view?usp=sharing",
+      tech: "React.js • TypeScript • Vite • Tailwind CSS • React Router • Axios • Node.js • Express.js • Python • FastAPI • REST APIs • PostgreSQL • NeonDB • Google Gemini AI • Google Generative AI SDK • LLM Integration • Agentic AI Architecture • AI Agents • Tool Calling • Function Calling • Model Context Protocol (MCP) • MCP Server • MCP Inspector • Retrieval-Augmented Generation (RAG) • Text Embeddings • Semantic Search • Vector Search • Sentence Transformers • Document Processing (PDF, TXT) • HR Knowledge Retrieval • AI-Powered HR Assistant • AI Governance • Responsible AI • AI Guardrails • PII Detection • Data Privacy • Role-Based Access Control (RBAC) • JWT Authentication • Employee Management • HR Workflow Automation • Twilio Integration • Email Notifications • Git • GitHub",
+      isNew: true,
     },
     {
       title: "AI Business Assistant Agent – AI Assistant & RAG Integration",
@@ -686,7 +694,14 @@ export default function Dashboard() {
                 rel="noopener noreferrer"
                 className="group"
               >
-                <div className="bg-white/10 backdrop-blur-lg border border-white/20 rounded-2xl p-6 hover:scale-105 hover:border-cyan-400 transition-all duration-300 shadow-xl">
+                {/* <div className="bg-white/10 backdrop-blur-lg border border-white/20 rounded-2xl p-6 hover:scale-105 hover:border-cyan-400 transition-all duration-300 shadow-xl"> */}
+                <div
+                  className={`${
+                    project.title.startsWith("HR Agentic AI Assistant")
+                      ? "bg-gradient-to-br from-red-700 via-red-800 to-red-950 border-red-400"
+                      : "bg-white/10 border-white/20"
+                  } backdrop-blur-lg border rounded-2xl p-6 hover:scale-105 hover:border-cyan-400 transition-all duration-300 shadow-xl`}
+                >
                   {/*    <div className="flex items-center gap-4">
                     <div className="p-3 rounded-xl bg-gradient-to-r from-cyan-500 to-blue-500">
                       <Icon size={30} className="text-white" />
